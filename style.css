@@ -1,0 +1,85 @@
+*{
+    margin: 0px;
+    padding: 0px;
+    font-family: Georgia, 'Times New Roman', Times, serif;
+}
+
+
+body{
+    background-color: #6b0f1a;
+    text-align: center;
+}
+
+#tic{
+    color: #e59d2c;
+}
+
+#tac{
+    color: #f3d58d;
+}
+
+#toe{
+    color: #dce0d9;
+}
+
+h2{
+    margin-top: 30px;
+    font-size: 53px;
+}
+
+#reset{
+    height: 10vmin;
+    width: 20vmin;
+    font-size: 6vmin;
+    border: none;
+    border-radius: 10px;
+    position: relative;
+    right: 8px;
+    top: 14px;
+    font-weight: bold;
+    background-color: #efdfbb;
+    box-shadow: 0 0 1rem rgba(0, 0, 0, 1);
+}
+
+.container{
+    height: 66vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.game{
+    gap: 1.7vmin;
+    height: 60vmin;
+    width: 60vmin;
+    display: flex;
+    flex-wrap: wrap;
+}
+
+.box{
+    color: black;
+    background-color: #efdfbb;
+    height: 18vmin;
+    width: 18vmin;
+    border-radius: 10px;
+    border: none;
+    font-size: 13vmin;
+    box-shadow: 0 0 1rem rgba(0, 0, 0, 0.4);
+}
+
+.winner{
+    font-size: 15vmin;
+    display: flex;
+    justify-content: center;
+    height: 100vmin;
+    align-items: center;
+}
+
+.hide{
+    display: none;
+}
+
+.jeet{
+    color: #FFBA49;
+    font-weight: 700;
+}
